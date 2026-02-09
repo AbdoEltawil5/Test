@@ -4,7 +4,7 @@ This guide outlines the core conventions used in our .NET project that follows D
 
 ---
 
-### ✅ Endpoint Routing Convention
+### ✅ Endpoint Routing Convention 
 
 All API endpoint routes **must use kebab-case** (lowercase with hyphens) for consistency and readability.
 
